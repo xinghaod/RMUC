@@ -1,0 +1,19 @@
+{
+  "manifest_version": 1,
+  "protocol": {
+    "name": "RoboMaster 2027 机甲大师高校系列赛通信协议",
+    "version": "1.0.0",
+    "published_on": "2026-10-29",
+    "redistribution": "external-reference-only",
+    "adaptation_notes": "基于 2027 协议适配：新增控制度字段(total_CP_ally/enemy)、MapClickInfo/MapClickCmd 双 topic；其余 30 个消息字段编号与类型经逐项核对与 2026 一致。项目自定义封装消息(GlobalUnitStatusInternal/GameInfo 等)保留以维持内部链路。"
+  },
+  "canonical_schema": "src/network/proto/robomaster.proto",
+  "alignment_status": "in-progress",
+  "verified_sections": [
+    "2.2.3",
+    "2.2.14",
+    "2.2.21",
+    "2.2.30"
+  ],
+  "known_gaps_document": "docs/maintainers/protocol-convergence-plan.md"
+}
